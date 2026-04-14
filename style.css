@@ -1,0 +1,84 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e6e6e6;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Div principal - Aplicando Margem e Padding */
+#layout-principal {
+    width: 750px;
+    margin: 0 auto; /* Centraliza a div na página */
+    background-color: #ffffff;
+    border: 3px solid #005691; /* Borda Azul CCR */
+    padding: 30px; /* Espaço interno para o conteúdo não colar na borda */
+}
+
+header {
+    text-align: center;
+    border-bottom: 4px solid #f26522; /* Borda Laranja CCR */
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #005691;
+    margin-top: 10px;
+}
+
+/* Blocos de conteúdo com Box Model */
+.conteudo-bloco {
+    margin-bottom: 25px; /* Espaço entre as seções */
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    color: #f26522;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* Estilo da Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Une as bordas da tabela */
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #005691;
+    color: white;
+}
+
+/* Link */
+a {
+    color: #005691;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 40px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+    text-align: center;
+    font-size: 0.9em;
+    color: #555;
+}
