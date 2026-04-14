@@ -1,0 +1,13 @@
+# Pasta de configurações do VS Code
+.vscode/
+
+# Arquivos temporários do OneDrive (importante pra você!)
+*.one
+*.onedrive
+.DS_Store
+
+# Logs de erro
+*.log
+
+# Caso você use o Live Server, ele pode criar arquivos temporários
+.live-server/
